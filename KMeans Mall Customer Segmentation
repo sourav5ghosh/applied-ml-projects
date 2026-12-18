@@ -167,11 +167,3 @@ df.to_csv(
 )
 
 print("Clustered dataset exported successfully!")
-
-#Conclusion
-
-from google.colab import files
-
-files.download('Mall_Customer_Clustered.csv')
-
-
